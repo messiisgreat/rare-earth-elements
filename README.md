@@ -6,9 +6,39 @@ A small, source-linked dataset transcribing the six cases in the research summar
 
 Open `index.html` through a local static web server or GitHub Pages. The page loads the records in `data/products.json` and displays linked images from their original hosts.
 
-## Image handling
+## Images
 
-Product and illustration images are referenced by their original URLs; they are **not copied into this repository**. Their ownership and reuse terms remain with the source publishers. Check permission and the source site's terms before downloading, redistributing, or using an image outside this source-linked catalog. Some cases have no confirmed image.
+These images are embedded directly from their original hosts, so they should display in the rendered README. They are **not copied into this repository**; ownership and reuse terms remain with the source publishers. Check permission before downloading or reusing them elsewhere. If a host blocks external embedding or changes its URL, the image may not display.
+
+### Germany — Rocky Mountain Phyto-Mikromineralien Ur-Essenz
+
+[![Rocky Mountain bottle — Biodelikat](https://www.biodelikat.de/wp-content/uploads/2021/01/phyto-mikromineralien_ur-essenz.png)](https://www.biodelikat.de/shop/rocky_mountain_phytomineralien_mikromineralien/)
+
+[![Rocky Mountain product image — Kornkammer Natur](https://www.kornkammer-natur.de/cdn/shop/files/Phytoessenzen-Rocky-Mountain-500ml-Kornkammer-Natur.jpg?v=1780467431&width=1500)](https://www.kornkammer-natur.de/products/phyto-mikromineralien-ur-essenz)
+
+### Japan — historical analysis and CR Mineral / Runrun Mineral
+
+[![Illustration on the BioTechno Sangyo analysis page](http://biotechno.co.jp/wp-content/uploads/2017/05/re_05.jpg)](https://www.biotechno.co.jp/research/mineral/)
+
+[![Runrun Mineral tablet product](https://static.wixstatic.com/media/53417f_c938ae673ede4523a66a3eee1a29817a~mv2.jpg/v1/fill/w_259,h_257,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/runrun_edited.jpg)](https://www.create-shop.jp/blank-4)
+
+[![CR Mineral banner](https://static.wixstatic.com/media/1b504b_0a18a752a2bb458681891313f13e8e9f~mv2.jpg/v1/fill/w_425,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/cr.jpg)](https://www.create-shop.jp/blank-4)
+
+### United States — Youngevity Plant Derived Minerals
+
+[![Youngevity product bottle](https://naturescountrystore.com/media/ecom/prodlg/plant-derived-mins.jpg)](https://naturescountrystore.com/Item/YoungevityPlantDerivedMinerals)
+
+[![Youngevity supplement facts panel](https://naturescountrystore.com/media/ecom/prodlg/plant_derived_minerals_supfacts.jpg)](https://naturescountrystore.com/Item/YoungevityPlantDerivedMinerals)
+
+### United Kingdom — Life Minerals Colloidal Mineral Formula
+
+[![Life Minerals front-of-pack image](https://lifeminerals.co.uk/wp-content/uploads/2026/07/LM-front-triple-bright.webp)](https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/)
+
+[![Life Minerals side label image 1](https://lifeminerals.co.uk/wp-content/uploads/2026/07/LM-side-1.webp)](https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/)
+
+[![Life Minerals side label image 2](https://lifeminerals.co.uk/wp-content/uploads/2026/07/LM-side-2.webp)](https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/)
+
+The China entry is context only; no specific product image was confirmed.
 
 ## Data caveats
 
