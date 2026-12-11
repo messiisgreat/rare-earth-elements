@@ -1,0 +1,317 @@
+{
+  "title": "Selected rare-earth disclosures in mineral products and related context",
+  "lastReviewed": "2026-12-10",
+  "scopeNote": "Six cases transcribed from the supplied research summary. A listed element is a source claim or reported analysis, not independent confirmation.",
+  "records": [
+    {
+      "id": "de-rocky-mountain-ur-essenz",
+      "country": "Germany",
+      "name": "Rocky Mountain Phyto-Mikromineralien Ur-Essenz",
+      "category": "Dietary supplement listing",
+      "evidenceType": "Retailer ingredient and trace-element disclosure",
+      "form": "Liquid, 500 ml",
+      "rareEarthElements": [
+        { "name": "Cerium", "symbol": "Ce" },
+        { "name": "Lanthanum", "symbol": "La" },
+        { "name": "Praseodymium", "symbol": "Pr" },
+        { "name": "Neodymium", "symbol": "Nd" },
+        { "name": "Samarium", "symbol": "Sm" },
+        { "name": "Europium", "symbol": "Eu" },
+        { "name": "Gadolinium", "symbol": "Gd" },
+        { "name": "Terbium", "symbol": "Tb" },
+        { "name": "Dysprosium", "symbol": "Dy" },
+        { "name": "Holmium", "symbol": "Ho" },
+        { "name": "Erbium", "symbol": "Er" },
+        { "name": "Ytterbium", "symbol": "Yb" },
+        { "name": "Lutetium", "symbol": "Lu" },
+        { "name": "Scandium", "symbol": "Sc" },
+        { "name": "Yttrium", "symbol": "Y" }
+      ],
+      "quantitativeRareEarthData": null,
+      "sellerClaims": [
+        "Retailer describes more than 70 colloidal minerals and trace elements.",
+        "Retailer describes the minerals as plant-derived and sourced from ancient deposits in Utah."
+      ],
+      "caveats": [
+        "The retailer's trace-element list also includes thorium and thallium.",
+        "The source provides no quantities for the listed rare-earth elements."
+      ],
+      "sources": [
+        {
+          "label": "Biodelikat product listing",
+          "url": "https://www.biodelikat.de/shop/rocky_mountain_phytomineralien_mikromineralien/"
+        },
+        {
+          "label": "Kornkammer Natur product listing",
+          "url": "https://www.kornkammer-natur.de/products/phyto-mikromineralien-ur-essenz"
+        }
+      ],
+      "images": [
+        {
+          "label": "Bottle image — Biodelikat",
+          "url": "https://www.biodelikat.de/wp-content/uploads/2021/01/phyto-mikromineralien_ur-essenz.png",
+          "sourcePage": "https://www.biodelikat.de/shop/rocky_mountain_phytomineralien_mikromineralien/",
+          "kind": "product"
+        },
+        {
+          "label": "Product image — Kornkammer Natur",
+          "url": "https://www.kornkammer-natur.de/cdn/shop/files/Phytoessenzen-Rocky-Mountain-500ml-Kornkammer-Natur.jpg?v=1780467431&width=1500",
+          "sourcePage": "https://www.kornkammer-natur.de/products/phyto-mikromineralien-ur-essenz",
+          "kind": "product"
+        }
+      ]
+    },
+    {
+      "id": "jp-american-longevity-analysis",
+      "country": "Japan",
+      "name": "American Longevity plant-derived colloidal minerals — historical analysis",
+      "category": "Analytical reference; not a current sales listing",
+      "evidenceType": "Website reproducing reported analysis",
+      "form": "Liquid colloidal mineral product (as described by the source)",
+      "rareEarthElements": [
+        { "name": "Cerium", "symbol": "Ce" },
+        { "name": "Neodymium", "symbol": "Nd" },
+        { "name": "Lanthanum", "symbol": "La" },
+        { "name": "Samarium", "symbol": "Sm" },
+        { "name": "Praseodymium", "symbol": "Pr" },
+        { "name": "Gadolinium", "symbol": "Gd" },
+        { "name": "Dysprosium", "symbol": "Dy" },
+        { "name": "Ytterbium", "symbol": "Yb" }
+      ],
+      "quantitativeRareEarthData": {
+        "unit": "mg/L",
+        "reportedBySourceAs": "Mean reported analysis; attributed to G. Schrauzer, 2002",
+        "values": [
+          { "name": "Cerium", "symbol": "Ce", "value": 0.55 },
+          { "name": "Neodymium", "symbol": "Nd", "value": 0.375 },
+          { "name": "Lanthanum", "symbol": "La", "value": 0.195 },
+          { "name": "Samarium", "symbol": "Sm", "value": 0.0425 },
+          { "name": "Praseodymium", "symbol": "Pr", "value": 0.0325 }
+        ]
+      },
+      "sellerClaims": [],
+      "caveats": [
+        "This is an analysis reference on a Japanese company website, not a product sales page or current label.",
+        "The image is an illustration, not a product photograph."
+      ],
+      "sources": [
+        {
+          "label": "BioTechno Sangyo — major mineral components",
+          "url": "https://www.biotechno.co.jp/research/mineral/"
+        }
+      ],
+      "images": [
+        {
+          "label": "Illustration on the analysis page",
+          "url": "http://biotechno.co.jp/wp-content/uploads/2017/05/re_05.jpg",
+          "sourcePage": "https://www.biotechno.co.jp/research/mineral/",
+          "kind": "illustration"
+        }
+      ]
+    },
+    {
+      "id": "jp-cr-mineral-runrun",
+      "country": "Japan",
+      "name": "CR Mineral / Runrun Mineral",
+      "category": "Raw material and separately referenced processed tablet",
+      "evidenceType": "Manufacturer page element list",
+      "form": "CR Mineral: ultrafine powder raw material; Runrun Mineral: processed tablet product referenced by the page",
+      "rareEarthElements": [
+        { "name": "Scandium", "symbol": "Sc" },
+        { "name": "Yttrium", "symbol": "Y" },
+        { "name": "Lanthanum", "symbol": "La" },
+        { "name": "Cerium", "symbol": "Ce" },
+        { "name": "Praseodymium", "symbol": "Pr" },
+        { "name": "Neodymium", "symbol": "Nd" },
+        { "name": "Samarium", "symbol": "Sm" },
+        { "name": "Gadolinium", "symbol": "Gd" },
+        { "name": "Dysprosium", "symbol": "Dy" }
+      ],
+      "quantitativeRareEarthData": null,
+      "sellerClaims": [
+        "Manufacturer describes the material as marine fulvic-acid mineral material and lists 37 natural minerals."
+      ],
+      "caveats": [
+        "The manufacturer explicitly says CR Mineral raw material is not a food; its page separately references a processed tablet product.",
+        "Element names appear in the source, but numerical values could not be read from its table."
+      ],
+      "sources": [
+        {
+          "label": "Create Co. — CR Mineral",
+          "url": "https://www.create-shop.jp/blank-4"
+        }
+      ],
+      "images": [
+        {
+          "label": "Runrun Mineral tablet product image",
+          "url": "https://static.wixstatic.com/media/53417f_c938ae673ede4523a66a3eee1a29817a~mv2.jpg/v1/fill/w_259,h_257,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/runrun_edited.jpg",
+          "sourcePage": "https://www.create-shop.jp/blank-4",
+          "kind": "product"
+        },
+        {
+          "label": "CR Mineral banner",
+          "url": "https://static.wixstatic.com/media/1b504b_0a18a752a2bb458681891313f13e8e9f~mv2.jpg/v1/fill/w_425,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/cr.jpg",
+          "sourcePage": "https://www.create-shop.jp/blank-4",
+          "kind": "banner"
+        }
+      ]
+    },
+    {
+      "id": "us-youngevity-plant-derived-minerals",
+      "country": "United States",
+      "name": "Youngevity Plant Derived Minerals / Majestic Earth Plant Derived Minerals",
+      "category": "Dietary supplement listing",
+      "evidenceType": "Retailer ingredient disclosure",
+      "form": "Liquid concentrate",
+      "rareEarthElements": [
+        { "name": "Cerium", "symbol": "Ce" },
+        { "name": "Dysprosium", "symbol": "Dy" },
+        { "name": "Erbium", "symbol": "Er" },
+        { "name": "Europium", "symbol": "Eu" },
+        { "name": "Gadolinium", "symbol": "Gd" },
+        { "name": "Holmium", "symbol": "Ho" },
+        { "name": "Lanthanum", "symbol": "La" },
+        { "name": "Lutetium", "symbol": "Lu" },
+        { "name": "Neodymium", "symbol": "Nd" },
+        { "name": "Praseodymium", "symbol": "Pr" },
+        { "name": "Samarium", "symbol": "Sm" },
+        { "name": "Terbium", "symbol": "Tb" },
+        { "name": "Thulium", "symbol": "Tm" },
+        { "name": "Ytterbium", "symbol": "Yb" },
+        { "name": "Yttrium", "symbol": "Y" }
+      ],
+      "quantitativeRareEarthData": null,
+      "sellerClaims": [
+        "Retailer describes up to 77 minerals and minerals extracted from ancient Utah soils."
+      ],
+      "caveats": [
+        "The evidence is from a retailer page; the official product page was not independently retrieved.",
+        "The retailer's disclosure includes arsenic, cadmium, lead, mercury, thorium, and other elements in addition to the rare-earth elements."
+      ],
+      "sources": [
+        {
+          "label": "Nature's Country Store product listing",
+          "url": "https://naturescountrystore.com/Item/YoungevityPlantDerivedMinerals"
+        },
+        {
+          "label": "Youngevity official product page (not retrieved during review)",
+          "url": "https://youngevity.com/us_en/youngevity-life/inflammation/plant-derived-minerals.html"
+        }
+      ],
+      "images": [
+        {
+          "label": "Product bottle image — Nature's Country Store",
+          "url": "https://naturescountrystore.com/media/ecom/prodlg/plant-derived-mins.jpg",
+          "sourcePage": "https://naturescountrystore.com/Item/YoungevityPlantDerivedMinerals",
+          "kind": "product"
+        },
+        {
+          "label": "Supplement facts image — Nature's Country Store",
+          "url": "https://naturescountrystore.com/media/ecom/prodlg/plant_derived_minerals_supfacts.jpg",
+          "sourcePage": "https://naturescountrystore.com/Item/YoungevityPlantDerivedMinerals",
+          "kind": "label"
+        }
+      ]
+    },
+    {
+      "id": "uk-life-minerals-colloidal-formula",
+      "country": "United Kingdom",
+      "name": "Life Minerals Colloidal Mineral Formula with Grape Juice Extract",
+      "category": "Food supplement listing",
+      "evidenceType": "Seller product description and element disclosure",
+      "form": "Liquid, 500 ml bottles",
+      "rareEarthElements": [
+        { "name": "Cerium", "symbol": "Ce" },
+        { "name": "Dysprosium", "symbol": "Dy" },
+        { "name": "Erbium", "symbol": "Er" },
+        { "name": "Europium", "symbol": "Eu" },
+        { "name": "Gadolinium", "symbol": "Gd" },
+        { "name": "Holmium", "symbol": "Ho" },
+        { "name": "Lanthanum", "symbol": "La" },
+        { "name": "Lutetium", "symbol": "Lu" },
+        { "name": "Neodymium", "symbol": "Nd" },
+        { "name": "Praseodymium", "symbol": "Pr" },
+        { "name": "Samarium", "symbol": "Sm" },
+        { "name": "Terbium", "symbol": "Tb" },
+        { "name": "Ytterbium", "symbol": "Yb" },
+        { "name": "Yttrium", "symbol": "Y" }
+      ],
+      "quantitativeRareEarthData": null,
+      "sellerClaims": [
+        "Seller describes more than 70 minerals and trace elements from North American humic shale/clay deposits."
+      ],
+      "caveats": [
+        "The seller lists arsenic, cadmium, lead, and mercury in the full element disclosure.",
+        "The rare-earth elements are not individually quantified in the listing."
+      ],
+      "sources": [
+        {
+          "label": "Life Minerals product listing",
+          "url": "https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/"
+        }
+      ],
+      "images": [
+        {
+          "label": "Front-of-pack product image",
+          "url": "https://lifeminerals.co.uk/wp-content/uploads/2026/07/LM-front-triple-bright.webp",
+          "sourcePage": "https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/",
+          "kind": "product"
+        },
+        {
+          "label": "Side label image 1",
+          "url": "https://lifeminerals.co.uk/wp-content/uploads/2026/07/LM-side-1.webp",
+          "sourcePage": "https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/",
+          "kind": "label"
+        },
+        {
+          "label": "Side label image 2",
+          "url": "https://lifeminerals.co.uk/wp-content/uploads/2026/07/LM-side-2.webp",
+          "sourcePage": "https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/",
+          "kind": "label"
+        }
+      ]
+    },
+    {
+      "id": "cn-maifan-stone-context",
+      "country": "China",
+      "name": "Maifan stone (麦饭石) and tea testing — related context, not a confirmed supplement case",
+      "category": "Unverified product context and food-regulation context",
+      "evidenceType": "Science-information article and secondary reporting; no verified seller label",
+      "form": "No specific health-food product confirmed",
+      "rareEarthElements": [
+        { "name": "Lanthanum", "symbol": "La" },
+        { "name": "Cerium", "symbol": "Ce" },
+        { "name": "Yttrium", "symbol": "Y" },
+        { "name": "Ytterbium", "symbol": "Yb" }
+      ],
+      "quantitativeRareEarthData": null,
+      "sellerClaims": [
+        "Cited science-information material describes rare-earth elements among elements reported in maifan stone."
+      ],
+      "caveats": [
+        "A specific health-food product, product photo, and seller ingredient panel were not confirmed.",
+        "The tea-residue testing and later regulatory change are context only; tea is not a health-food product example.",
+        "Commercial pages cited in the supplied summary were not retrieved, so no product-level claim is made."
+      ],
+      "sources": [
+        {
+          "label": "科普中国 — 麦饭石",
+          "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=0&ar_id=184814"
+        },
+        {
+          "label": "People's Daily — tea rare-earth limit context",
+          "url": "http://health.people.com.cn/n1/2017/0510/c14739-29264992.html"
+        },
+        {
+          "label": "Ximin Weekly — tea testing context",
+          "url": "https://m.xinminweekly.com.cn/content/1102.html"
+        },
+        {
+          "label": "Eurofins — food and feed context",
+          "url": "https://www.eurofins.com/de-de/lebensmittel/news/seltene-erden-in-lebensmitteln-und-futtermitteln/"
+        }
+      ],
+      "images": []
+    }
+  ]
+}
