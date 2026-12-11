@@ -6,6 +6,19 @@ A small, source-linked dataset transcribing the six cases in the research summar
 
 Open `index.html` through a local static web server or GitHub Pages. The page loads the records in `data/products.json` and displays linked images from their original hosts.
 
+## Data summary
+
+These are source disclosures and historical analytical information, not independent tests of products currently for sale. Element symbols are used to keep the lists readable.
+
+| Country and case | Source-reported rare-earth elements | Quantities / evidence |
+| --- | --- | --- |
+| Germany — [Rocky Mountain Phyto-Mikromineralien Ur-Essenz](https://www.biodelikat.de/shop/rocky_mountain_phytomineralien_mikromineralien/) | Sc, Y, La, Ce, Pr, Nd, Sm, Eu, Gd, Tb, Dy, Ho, Er, Yb, Lu | Retailer lists these among 70+ minerals/trace elements; no rare-earth amounts stated. Liquid, 500 ml. |
+| Japan — [American Longevity historical analysis](https://www.biotechno.co.jp/research/mineral/) | Ce, Nd, La, Sm, Pr, Gd, Dy, Sc, Yb | Reported analysis attributed to G. Schrauzer (2002): Ce 0.55, Nd 0.375, La 0.195, Sm 0.0425, Pr 0.0325, Sc 0.045 mg/L. Not a current product label. |
+| Japan — [CR Mineral / Runrun Mineral](https://www.create-shop.jp/blank-4) | Sc, Y, La, Ce, Pr, Nd, Sm, Gd, Dy | Source lists elements but numerical amounts could not be read. CR Mineral itself is described as a raw material, not food; the page separately refers to a processed tablet. |
+| United States — [Youngevity Plant Derived Minerals](https://naturescountrystore.com/Item/YoungevityPlantDerivedMinerals) | Ce, Dy, Er, Eu, Gd, Ho, La, Lu, Nd, Pr, Sm, Tb, Tm, Sc, Yb, Y | Retailer lists these in a liquid supplement ingredient disclosure and claims up to 77 minerals; no rare-earth amounts stated. |
+| United Kingdom — [Life Minerals Colloidal Mineral Formula](https://lifeminerals.co.uk/product/life-minerals-colloidal-mineral-formula-x3/) | Ce, Dy, Er, Eu, Gd, Ho, La, Lu, Nd, Pr, Sm, Tb, Sc, Yb, Y | Seller lists these among 70+ minerals/trace elements; no rare-earth amounts stated. Liquid, 500 ml bottles. |
+| China — [maifan stone and tea context](https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=0&ar_id=184814) | La, Ce, Y, Yb | Context only. No specific health-food product, seller ingredient panel, or product image was verified; no amounts reported. Tea testing is not a supplement example. |
+
 ## Images
 
 These images are embedded directly from their original hosts, so they should display in the rendered README. They are **not copied into this repository**; ownership and reuse terms remain with the source publishers. Check permission before downloading or reusing them elsewhere. If a host blocks external embedding or changes its URL, the image may not display.

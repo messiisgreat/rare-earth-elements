@@ -76,6 +76,7 @@
         { "name": "Praseodymium", "symbol": "Pr" },
         { "name": "Gadolinium", "symbol": "Gd" },
         { "name": "Dysprosium", "symbol": "Dy" },
+        { "name": "Scandium", "symbol": "Sc" },
         { "name": "Ytterbium", "symbol": "Yb" }
       ],
       "quantitativeRareEarthData": {
@@ -86,7 +87,8 @@
           { "name": "Neodymium", "symbol": "Nd", "value": 0.375 },
           { "name": "Lanthanum", "symbol": "La", "value": 0.195 },
           { "name": "Samarium", "symbol": "Sm", "value": 0.0425 },
-          { "name": "Praseodymium", "symbol": "Pr", "value": 0.0325 }
+          { "name": "Praseodymium", "symbol": "Pr", "value": 0.0325 },
+          { "name": "Scandium", "symbol": "Sc", "value": 0.045 }
         ]
       },
       "sellerClaims": [],
@@ -177,6 +179,7 @@
         { "name": "Samarium", "symbol": "Sm" },
         { "name": "Terbium", "symbol": "Tb" },
         { "name": "Thulium", "symbol": "Tm" },
+        { "name": "Scandium", "symbol": "Sc" },
         { "name": "Ytterbium", "symbol": "Yb" },
         { "name": "Yttrium", "symbol": "Y" }
       ],
@@ -233,6 +236,7 @@
         { "name": "Praseodymium", "symbol": "Pr" },
         { "name": "Samarium", "symbol": "Sm" },
         { "name": "Terbium", "symbol": "Tb" },
+        { "name": "Scandium", "symbol": "Sc" },
         { "name": "Ytterbium", "symbol": "Yb" },
         { "name": "Yttrium", "symbol": "Y" }
       ],
